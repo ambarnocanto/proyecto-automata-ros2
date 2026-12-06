@@ -26,3 +26,7 @@ source install/setup.bash
 ros2 run bateria_sim bateria_sim_node
 ros2 run bateria_sim predictor_autonomia
 ros2 run bateria_sim nodo_supervisor
+
+## Avance 3
+- **Video de revisión:** https://drive.google.com/drive/folders/1jamMgQu7g75LUlzLWiTKOuOt-FkuzsfQ?usp=sharing
+- **Informe IEEE:** `resultados/MEC451_P3_Grupo3_Avance3.pdf`
